@@ -1,5 +1,5 @@
 {
-    "version": "3.4.2",
+    "version": "3.5.0",
     "books": [
         {
             "book": {
@@ -17,7 +17,7 @@
             },
             "songCount": 3300,
             "fileSizeBytes": 1191269,
-            "checksum": "f1e49f78debf1efc327d8978af378db46b413b10e238c9a84cd5f3da93ae6fe9"
+            "checksum": "57150d4527fc34a33a4a485463a5d8462fda013351a5e39ef6ffb2b8e7f95ceb"
         },
         {
             "book": {
@@ -51,7 +51,7 @@
             },
             "songCount": 3056,
             "fileSizeBytes": 1133253,
-            "checksum": "8c4c34225278816bf000a183f69de0daaa53a5ce7bc87c202c3811259e02773d"
+            "checksum": "8b151fa8d723b6b3c85f18e659cc893d5907b2adfabb3155b82f3e40f12cd7f3"
         },
         {
             "book": {
@@ -85,7 +85,7 @@
             },
             "songCount": 2555,
             "fileSizeBytes": 967125,
-            "checksum": "65ddcafb8078541c775ac8ceb0bd98305137c1275ddf62c107b45bffe7e9324f"
+            "checksum": "09de672359698a3ea2b31d5a504152fa9eaa9da5d24d9fc3a7bd90d29a3b28c0"
         },
         {
             "book": {
@@ -108,7 +108,7 @@
             },
             "songCount": 2001,
             "fileSizeBytes": 729957,
-            "checksum": "4d456ab21932eb0b8600605422ed8d201abaa712312a641b9db2fb53b694cd09"
+            "checksum": "49c85f1e36d91b793525a4334d5a08dbf48456c24ef6621e76325c2efb99b61f"
         },
         {
             "book": {
@@ -127,7 +127,7 @@
             },
             "songCount": 800,
             "fileSizeBytes": 274037,
-            "checksum": "43bfa4de825a4c233415aef4593e06fc3eca4ac460649c4d65ebb3104f7a945f"
+            "checksum": "f8c2f8e04656d08873dd879bf0019209e39d61a9450d2b7a279182295dc02178"
         },
         {
             "book": {
@@ -142,8 +142,8 @@
                 "priority": 19
             },
             "songCount": 530,
-            "fileSizeBytes": 140469,
-            "checksum": "dbbd3134863f8adbd8d9d2a3e29335d56603c29e3a2de5a14ae4d99d94112317"
+            "fileSizeBytes": 140453,
+            "checksum": "1415c6f565864b026bb501e0b75e067785537aac8d0b99e974efe1058dbead7f"
         },
         {
             "book": {
@@ -160,7 +160,7 @@
             },
             "songCount": 1150,
             "fileSizeBytes": 464357,
-            "checksum": "c0440503eee709a099b1a21463e5a76001c4635dfa13c52c11d2bc2968e0b651"
+            "checksum": "f74dafedecfb16af160e183f758b3c4b74bfe4889c1e3a2d1462f0e21d033228"
         },
         {
             "book": {
@@ -178,7 +178,7 @@
             },
             "songCount": 298,
             "fileSizeBytes": 101269,
-            "checksum": "e9f7d08853d1a3b62ad7131f46a69714c695e0d4537e8ef6b39d27ee2536f0f4"
+            "checksum": "05b210bed7c1b869daae4c72547184c77dea75331afa5031962630e0aa28ff73"
         },
         {
             "book": {
@@ -196,7 +196,7 @@
             },
             "songCount": 359,
             "fileSizeBytes": 122901,
-            "checksum": "0ca497f62a21a1a01ee6a8dde1939ea7770fbd4c76a8b955a1703c55a7e0854b"
+            "checksum": "269dc804c889a62131b82e1899457f2cee862b26f0368df7e8afc29bc29a80c3"
         },
         {
             "book": {
@@ -213,7 +213,7 @@
             },
             "songCount": 281,
             "fileSizeBytes": 99205,
-            "checksum": "a6548751265a64b4c4b78fd8a9be2660b56016c3e69b0575d165805c0be2d329"
+            "checksum": "e42a61a43d3fbd41cb0a73b096aa140b685215467e81be16b79a56590ec581b9"
         },
         {
             "book": {
@@ -230,8 +230,24 @@
                 "description": "Сборник христианских молодёжных песен"
             },
             "songCount": 210,
-            "fileSizeBytes": 78261,
-            "checksum": "137691d9d8b13469e63a8d3b78422df1a3e624e6769d72c1c8f1e45f52c1886a"
+            "fileSizeBytes": 78277,
+            "checksum": "4e91cea92eddf3613c6533399db7b26532560b5e00f35d520737c63405e28ca8"
+        },
+        {
+            "book": {
+                "id": "Psalmospivy1047",
+                "version": "1.0",
+                "locales": [
+                    "uk"
+                ],
+                "name": "Псалмоспіви 1047 (Львів)",
+                "displayShortName": "Пс-1047",
+                "displayName": "Псалмоспіви 1047 (Львів)",
+                "priority": 13
+            },
+            "songCount": 1047,
+            "fileSizeBytes": 342053,
+            "checksum": "db4112cbf500ab7b47e7b3ab8a5550d0d501605e66d8fc4b27aa0830d51a280c"
         },
         {
             "book": {
@@ -240,15 +256,15 @@
                 "locales": [
                     "uk"
                 ],
-                "name": "Псалмоспіви",
-                "displayShortName": "Псалмоспіви",
-                "displayName": "Псалмоспіви",
+                "name": "Псалмоспіви 999",
+                "displayShortName": "Пс-999",
+                "displayName": "Псалмоспіви 999",
                 "priority": 12,
                 "releaseDate": "2001"
             },
             "songCount": 999,
-            "fileSizeBytes": 308165,
-            "checksum": "9569d6b411cb8eb9767305d2b0a1bd1ffce2943df63b657c19ce557493c23f9f"
+            "fileSizeBytes": 316533,
+            "checksum": "e88e3b29b7e292f37a8125f15b807df3c0cab18abaacd5b8640187f4bc001968"
         },
         {
             "book": {
@@ -264,8 +280,8 @@
                 "releaseDate": "2003"
             },
             "songCount": 770,
-            "fileSizeBytes": 229461,
-            "checksum": "1a4a43caf7cd30d6df51ac05a50a9e4bcd66e4dbe515a7ba2494ce898a4af0fd"
+            "fileSizeBytes": 230021,
+            "checksum": "ed5455162f84e90679ea3a672d176d862c9ff4a5935fbea745ed9165f5d1de40"
         },
         {
             "book": {
@@ -281,8 +297,8 @@
                 "releaseDate": "1997"
             },
             "songCount": 521,
-            "fileSizeBytes": 150709,
-            "checksum": "eaf7346e32c0178ce89d8abb53760d8d82975937893f09ee90b5416658b7fea9"
+            "fileSizeBytes": 153045,
+            "checksum": "baca4c4d2b09e8683cef5eef80824433bcaabfe59a91f58fbd6ac3a6e8e62417"
         },
         {
             "book": {
@@ -298,7 +314,7 @@
             },
             "songCount": 137,
             "fileSizeBytes": 39685,
-            "checksum": "52ab6726cae95ab3e0a629365a2a4638094f209557d339184bbd6cbbb40e3c03"
+            "checksum": "286e197370534b81d1db0e84dab9c820b3df03bc658d1f27b95a5f483c8ad1e1"
         },
         {
             "book": {
@@ -314,7 +330,7 @@
             },
             "songCount": 6182,
             "fileSizeBytes": 2112037,
-            "checksum": "e2aaadbd9f17d4bbf41261907aff264d676d21768a76419da15e537ceaeec977"
+            "checksum": "86e6e352c71be0e385b0b5b309211b22f155d2c1f3758b7a071747abc8353df5"
         }
     ]
 }
